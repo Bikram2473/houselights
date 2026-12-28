@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Book movies, concerts, comedy and more. Pick your exact seats and hold them while you pay." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" />
+  <title>Houselights: book events and pick your seats</title>
+  <script>
+    // Runs before the page is drawn, so a dark-mode visitor never sees a white flash.
+    document.documentElement.dataset.theme = localStorage.getItem('theme')
+            ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+  </script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

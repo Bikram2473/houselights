@@ -1,0 +1,38 @@
+server:
+  port: 8082
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:ticket-booking-local-secret-change-me-789}
+  mail:
+    from: ${MAIL_USERNAME:no-reply@houselights.local}
+
+spring:
+  application:
+    name: ticket-booking
+  datasource:
+    url: jdbc:postgresql://localhost:5433/booking
+    username: booking
+    password: booking
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  mvc:
+    problemdetails:
+      enabled: true
+  # Without the MAIL_ settings, emails go to Mailpit at http://localhost:8025
+  mail:
+    host: ${MAIL_HOST:localhost}
+    port: ${MAIL_PORT:1025}
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail.smtp.starttls.enable: true
+      mail.smtp.connectiontimeout: 5000
+      mail.smtp.timeout: 5000
+      mail.smtp.writetimeout: 5000
