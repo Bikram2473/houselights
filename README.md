@@ -89,7 +89,7 @@ Houselights is built around preventing that, and around three smaller problems t
   <img alt="The React website talks to a Spring Boot application with four parts: accounts, bookings, holds and live seats. Holds are locked in Redis, sales are stored in PostgreSQL, and Redis announces seat changes that are pushed back to every browser." src="docs/architecture-light.svg">
 </picture>
 
-**[Open the interactive version](https://YOUR-USERNAME.github.io/houselights/architecture.html)** and click any box to see what it does.
+**[Open the interactive version](https://bikram2473.github.io/houselights/architecture.html)** and click any box to see what it does.
 
 Redis and PostgreSQL have different jobs:
 
@@ -254,7 +254,7 @@ Money is stored in **paise** as a whole number, never as a decimal, so there are
 **You need:** Java 21, Maven, Node.js and Docker.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/houselights.git
+git clone https://github.com/Bikram2473/houselights.git
 cd houselights
 
 # 1. PostgreSQL, Redis and a pretend email inbox
